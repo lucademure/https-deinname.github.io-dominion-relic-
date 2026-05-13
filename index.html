@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dominion Relic | Coming 2026</title>
+<style>
+:root{--bg:#060405;--red:#8f1715;--gold:#d6b56b;--bone:#d8c7aa;--muted:#9a8a73;--line:rgba(214,181,107,.28);--panel:rgba(10,6,7,.86)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#060405;color:var(--bone);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+.top{position:fixed;z-index:10;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:18px 5vw;background:linear-gradient(#050303dd,#05030366,transparent)}
+.logo{letter-spacing:.18em;text-transform:uppercase;color:#f0d99d;font-weight:700;text-shadow:0 0 24px #8f1715}
+.logo span{display:inline-grid;place-items:center;width:38px;height:38px;margin-right:10px;border:1px solid var(--line);border-radius:50%;background:#150708}
+nav{display:flex;gap:26px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#e7d7b5cc}
+nav a:hover{color:#fff1c8}
+.hero{min-height:100vh;display:flex;align-items:end;padding:120px 6vw 70px;background:linear-gradient(90deg,#000c,#0005 36%,#0003 68%,#000c),linear-gradient(180deg,#0002 0%,#0003 60%,#060405 100%),url("./assets/dominion-hero.png") center/cover no-repeat}
+.hero-inner{max-width:760px}
+.eyebrow{color:var(--gold);letter-spacing:.28em;text-transform:uppercase;font-size:13px;margin-bottom:18px}
+h1{margin:0;color:#f1d89b;font-size:clamp(54px,8vw,126px);line-height:.84;letter-spacing:.04em;text-transform:uppercase;text-shadow:0 5px 0 #260000,0 0 48px #95170f}
+.hero p{font-size:clamp(18px,2vw,24px);line-height:1.55;color:#eadfcb;max-width:680px;text-shadow:0 3px 24px #000}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn{padding:15px 22px;border:1px solid var(--line);background:linear-gradient(#7b1511,#210708);color:#f2d99b;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+.btn.alt{background:#080506cc}
+section{padding:80px 6vw;border-top:1px solid rgba(214,181,107,.10)}
+.head{max-width:880px;margin-bottom:34px}
+.head h2{margin:0;color:#f0d99d;font-size:clamp(32px,4.8vw,72px);line-height:1;text-transform:uppercase;letter-spacing:.08em;text-shadow:0 0 34px #8f171555}
+.head p{line-height:1.7;color:#ddcfb6;font-size:18px}
+.lore{max-width:980px;padding:28px;border:1px solid var(--line);background:radial-gradient(circle at 15% 10%,#8f171544,transparent 300px),linear-gradient(#16090b,#070405);box-shadow:0 30px 90px #0008}
+.lore p{font-size:20px;line-height:1.75;color:#eadfcb;margin:0 0 18px}
+.lore p:last-child{color:#f0d99d;text-transform:uppercase;letter-spacing:.14em;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{min-height:320px;display:flex;flex-direction:column;justify-content:end;padding:24px;border:1px solid var(--line);background:linear-gradient(#0001,#000e),radial-gradient(circle at 50% 10%,#9b1b1744,transparent 280px),var(--panel)}
+.card h3{margin:0 0 10px;color:#f0d99d;text-transform:uppercase;letter-spacing:.14em;font-size:26px}
+.card p{margin:0;line-height:1.65;color:#ded0b8}
+.lykaner{background:linear-gradient(#0001,#000e),radial-gradient(circle at 45% 12%,#bdb59144,transparent 290px),#080707}
+.vampir{background:linear-gradient(#0001,#000e),radial-gradient(circle at 45% 12%,#ba171d66,transparent 290px),#100507}
+.daemon{background:linear-gradient(#0001,#000e),radial-gradient(circle at 45% 12%,#dd4d174f,transparent 290px),#100504}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.feature{min-height:165px;padding:20px;border:1px solid rgba(214,181,107,.22);background:#0d0809cc}
+.feature b{display:block;margin-bottom:10px;color:#f0d99d;text-transform:uppercase;letter-spacing:.1em}
+.feature span{line-height:1.55;color:#d8c7aa}
+.coming{display:grid;grid-template-columns:1.3fr .7fr;gap:18px}
+.box{padding:32px;border:1px solid var(--line);background:linear-gradient(#14080a,#050303)}
+.box p{line-height:1.75;color:#e2d3b8}
+.year{display:grid;place-items:center;min-height:260px;border:1px solid var(--line);background:radial-gradient(circle,#8f171555,transparent 260px),#090506}
+.year span{font-size:clamp(64px,10vw,132px);color:#f2d99b;text-shadow:0 0 38px #8f1715}
+.protect{max-width:1000px;padding:22px;border:1px solid rgba(214,181,107,.24);background:#0b0708;color:#d8c7aacc;line-height:1.7}
+.protect b{color:#f0d99d}
+footer{padding:28px 6vw;color:#d8c7aa88;background:#030202;border-top:1px solid rgba(214,181,107,.10);letter-spacing:.08em}
+@media(max-width:950px){nav{display:none}.cards,.grid,.coming{grid-template-columns:1fr}.hero{min-height:85vh}.card{min-height:230px}}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="#top"><span>Ϯ</span>Dominion Relic</a><nav><a href="#lore">Lore</a><a href="#factions">Factions</a><a href="#system">System</a><a href="#coming">Coming 2026</a></nav></header>
+<main id="top">
+<section class="hero"><div class="hero-inner"><div class="eyebrow">Second Life Roleplay & Combat System</div><h1>Dominion<br>Relic</h1><p>Ein Reich zerbricht. Etwas Altes erwacht. Und jene, die dem Ruf folgen, betreten kein Spiel — sie betreten ein Dominion.</p><div class="btns"><a class="btn" href="#coming">Coming 2026</a><a class="btn alt" href="#lore">Enter The Lore</a></div></div></section>
+<section id="lore"><div class="head"><h2>The Relic Is Awakening</h2><p>Eine düstere Welt für Second Life: Macht, Verrat, Jagd, Territorien und Entscheidungen, die ein Reich verändern.</p></div><div class="lore"><p>Unter dem Reich liegt etwas begraben, das niemals hätte erwachen dürfen.</p><p>Ein Relikt. Eine Macht. Ein Ruf aus der Dunkelheit.</p><p>Wer ihm folgt, wird nicht mehr derselbe sein. Manche werden jagen. Manche werden herrschen. Manche werden fallen.</p><p>Lass den Kampf beginnen.</p></div></section>
+<section id="factions"><div class="head"><h2>Choose Your Dominion</h2><p>Vampire, Lykaner und Dämonen — drei Mächte, ein dunkles Reich, ein Relikt.</p></div><div class="cards"><article class="card vampir"><h3>Vampire</h3><p>Blut, Kontrolle und uralte Eleganz. Wer die Nacht beherrscht, braucht keine Krone.</p></article><article class="card lykaner"><h3>Lykaner</h3><p>Instinkt, Stärke und Mondfluch. Wenn die Jagd beginnt, spricht nicht mehr der Mensch.</p></article><article class="card daemon"><h3>Dämonen</h3><p>Feuer, Verderbnis und Wille. Aus der Tiefe steigen jene auf, die keine Gnade suchen.</p></article></div></section>
+<section id="system"><div class="head"><h2>Built For The Realm</h2><p>Das System wird für Atmosphäre, Interaktion und echtes Second-Life-Rollenspiel aufgebaut.</p></div><div class="grid"><div class="feature"><b>Relic HUD</b><span>Dunkles Interface mit Life, Mana, Targeting und Combat.</span></div><div class="feature"><b>Target System</b><span>Geplant für echte registrierte Dominion-Spieler.</span></div><div class="feature"><b>Factions</b><span>Vampire, Lykaner und Dämonen als Kern des Reiches.</span></div><div class="feature"><b>Registry</b><span>Geplante Verbindung zu Profilen, Status und globaler Speicherung.</span></div></div></section>
+<section id="coming"><div class="coming"><div class="box"><div class="head"><h2>Coming 2026</h2></div><p>Dominion Relic befindet sich im Aufbau. HUD, Combat, Website, Design, Fraktionen und Systemlogik werden Schritt für Schritt zu einem vollständigen dunklen Rollenspiel-System verbunden.</p><p>Die Tore öffnen sich nicht für jeden. Doch wenn sie sich öffnen, wird das Dominion erwachen.</p><a class="btn" href="#top">Back To The Gate</a></div><div class="year"><span>2026</span></div></div></section>
+<section><div class="head"><h2>Protected Work</h2></div><div class="protect"><b>© 2026 Dominion Relic. All Rights Reserved. DMCA / Copyright Protected.</b><br>Kopieren, Nachbauen, Verändern, Verwenden oder Weitergeben von Design, Texten, Grafiken, HUD, Scripts, Lore, Konzepten oder Systembestandteilen ohne ausdrückliche Erlaubnis ist strengstens untersagt.</div></section>
+</main>
+<footer>Ϯ Dominion Relic — The Relic Is Awakening — Coming 2026 Ϯ</footer>
+</body>
+</html>
